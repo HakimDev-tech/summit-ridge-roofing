@@ -1,65 +1,21 @@
-# Summit Ridge Roofing — Website Redesign Demo
+# Summit Ridge Roofing — independent website concept
 
-A conversion-focused website redesign concept for a fictional residential roofing contractor.
+A standalone residential roofing website concept created by HK Labs to demonstrate brand positioning, editorial web design, responsive implementation and accessible interactions.
 
-## Overview
+## Concept scope
+- Fictional roofing brand and illustrative service descriptions.
+- No real contractor, phone number, customer reviews, project history, certifications, warranties, pricing or performance claims.
+- Contact details are intentionally placeholders; no backend or enquiry processing is implemented.
+- The concept is not a roofing quote, inspection or technical recommendation.
 
-Summit Ridge Roofing is a portfolio demo designed to demonstrate how an outdated local-service website can be transformed into a modern, mobile-first experience focused on generating calls and quote requests.
+## Experience
+- Editorial, full-bleed visual direction with a distinct slate / copper palette.
+- Responsive navigation, service overview, materials narrative, process, accessible FAQ disclosures and contact CTA.
+- Reduced-motion support and semantic page structure.
+- Footer attribution links to [HK Labs](https://hakimtech.vercel.app/).
 
-## Features
+## Run locally
+Open `index.html` in a browser or serve the repository root with any static file server.
 
-* Responsive mobile-first layout
-* Conversion-focused hero section
-* Clear calls to action
-* Before/after website comparison
-* Roofing services section
-* Benefits and trust signals
-* Service area presentation
-* Customer testimonials
-* FAQ accordion
-* Quote/contact form with client-side validation
-* Mobile navigation
-* Scroll/reveal animations
-* Basic accessibility considerations
-
-## Tech Stack
-
-* HTML5
-* CSS3
-* Vanilla JavaScript
-* Inline SVG
-
-No framework or backend is required.
-
-## Project Structure
-
-```text
-summit-ridge-roofing/
-├── index.html
-├── style.css
-├── main.js
-└── README.md
-```
-
-## Demo Notice
-
-This is a fictional portfolio project.
-
-Company information, statistics, testimonials, contact details and other business data shown in the demo are illustrative and do not represent a real roofing company or real customers.
-
-The contact form is also a frontend demonstration and does not submit information to a backend.
-
-## Purpose
-
-The project demonstrates:
-
-* Local-service website redesign
-* Conversion-oriented UX
-* Responsive frontend development
-* Clear information hierarchy
-* Trust-building elements
-* Lead-generation-focused landing page design
-
-## License
-
-MIT License.
+## Stack
+HTML, CSS and vanilla JavaScript.
