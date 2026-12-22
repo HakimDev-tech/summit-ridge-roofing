@@ -2880,3 +2880,26 @@ ul {
     grid-template-columns: 1fr;
   }
 }
+
+/* Summit Ridge — mountain-grade editorial system */
+:root{--navy:#111b27;--navy-light:#1b2a39;--navy-soft:#26394b;--cream:#f2efe8;--white:#fffdf9;--off-white:#f7f5f0;--text:#1b2732;--muted:#687581;--accent:#c46b43;--accent-dark:#a65331;--accent-light:#e4a07c;--border:#deded9;--border-dark:rgba(255,255,255,.14)}
+body{background:var(--off-white);color:var(--text)}
+.demo-bar{background:#111b27;color:#d8dfe5}.demo-bar span{background:#c46b43}
+.site-header{backdrop-filter:none;background:#fffdf9}
+.logo-mark{border-radius:3px;background:#111b27}
+.btn-primary{background:var(--accent);color:#fff}.btn-primary:hover{background:#a65331}
+.hero{background:var(--cream);padding:100px 0 120px}
+.hero-bg-shape{display:none}
+.hero-grid{grid-template-columns:1fr 1fr;gap:8vw}
+.hero h1{font-family:Georgia,serif;font-size:clamp(55px,6.5vw,88px);font-weight:400;letter-spacing:-.06em;line-height:1.02}
+.hero h1 span{color:var(--accent-dark)}
+.main-house-card{border-radius:2px;padding:12px;background:#111b27;box-shadow:0 35px 90px rgba(17,27,39,.22)}
+.floating-rating,.inspection-card{border-radius:2px}
+.trust-bar{background:#111b27}
+.section{padding:130px 0}
+h2,h3{letter-spacing:-.035em}
+.contact{background:#111b27}
+.footer{background:#09131c}
+.footer-bottom{border-top-color:rgba(255,255,255,.15)}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:45px}.hero{padding:70px 0 90px}.main-house-card{position:relative}.hero-visual{min-height:400px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
