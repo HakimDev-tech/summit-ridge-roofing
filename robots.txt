@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://summit-ridge-roofing-chi.vercel.app/sitemap.xml
