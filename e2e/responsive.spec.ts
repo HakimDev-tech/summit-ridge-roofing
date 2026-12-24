@@ -12,7 +12,7 @@ test("Summit Ridge has no horizontal overflow from 320px to 1920px", async ({ pa
 test("mobile navigation opens, follows a link and closes", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
-  const menu = page.getByRole("button", { name: "Open navigation" });
+  const menu = page.locator("#menuButton");
   await menu.click();
   await expect(menu).toHaveAttribute("aria-expanded", "true");
   await page.getByRole("link", { name: "Services", exact: true }).click();
